@@ -19,8 +19,8 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg?v=2" />
-  <img src="./assets/bento-light.svg?v=2" width="100%" alt="Skipp: 30-minute fashion delivery, 250+ brands, 95k+ SKUs, 13 cities. Side projects: StackKora, Kitabi, BuiltByChoice, Flip. Powerlifting." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg?v=3" />
+  <img src="./assets/bento-light.svg?v=3" width="100%" alt="Skipp: 30-minute fashion delivery, 250+ brands, 95k+ SKUs, 13 cities. Side projects: StackKora, Kitabi, Shatterix, Flip. Powerlifting." />
 </picture>
 
 <br />
