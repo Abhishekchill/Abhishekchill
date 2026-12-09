@@ -1,15 +1,9 @@
-### Abhishek Kumar
+<img src="./assets/banner.svg" width="100%" alt="Abhishek Kumar, Co-founder and CTO at Skipp" />
 
-Co-founder & CTO at **Skipp** · Director at **Zwoop Technologies** · Bengaluru
+I lead engineering at **Skipp**, India's first hyperlocal fast-fashion platform, and I'm a Director at **Zwoop Technologies**. My team builds the consumer and rider apps, the real-time inventory layer behind 237+ brands, and the AI that plans demand, ETAs and routes.
 
-I lead engineering at Skipp, India's first hyperlocal fast-fashion platform: branded fashion at your door in under 30 minutes.
+<sub>TYPESCRIPT &nbsp;·&nbsp; REACT NATIVE &nbsp;·&nbsp; NEXT.JS &nbsp;·&nbsp; NODE.JS &nbsp;·&nbsp; POSTGRESQL &nbsp;·&nbsp; REDIS &nbsp;·&nbsp; AWS</sub>
 
-- **30-minute delivery** in Bengaluru, Delhi and Mumbai, same-day in 11 cities, next-day across India
-- **237+ brands and 95k+ SKUs**, synced in real time
-- Consumer and rider apps, real-time logistics, and AI for demand forecasting, ETAs and routing
+**We're hiring** engineers who care about speed and craft → [abhishek@skipp.co.in](mailto:abhishek@skipp.co.in)
 
-**Stack:** TypeScript · React Native · Next.js · Node.js · PostgreSQL · Redis · AWS
-
-We're hiring engineers who care about speed and craft: [abhishek@skipp.co.in](mailto:abhishek@skipp.co.in)
-
-[LinkedIn](https://www.linkedin.com/in/abhishekkumar-dev/) · [X](https://x.com/abhishekxcode) · [Email](mailto:abhishek@skipp.co.in)
+[LinkedIn](https://www.linkedin.com/in/abhishekkumar-dev/) &nbsp;·&nbsp; [X](https://x.com/abhishekxcode) &nbsp;·&nbsp; [Email](mailto:abhishek@skipp.co.in)
