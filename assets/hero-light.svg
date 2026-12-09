@@ -1,21 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
-<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="900" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient>
-<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="330" y1="0" x2="870" y2="0"><stop offset="0" stop-color="#FFE680"/><stop offset=".5" stop-color="#FFC72C"/><stop offset="1" stop-color="#E09B00"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFC72C" stop-opacity="0.22"/><stop offset="1" stop-color="#FFC72C" stop-opacity="0"/></linearGradient>
+<radialGradient id="spot" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFC72C" stop-opacity="0.28"/><stop offset="1" stop-color="#FFC72C" stop-opacity="0"/></radialGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" opacity="0.04"/></pattern>
 <clipPath id="clip"><rect width="1200" height="440" rx="28"/></clipPath></defs>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,&quot;SF Pro Display&quot;,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif}
 .up{opacity:0;animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 </style>
+<style>.sweep{transform-origin:600px 470px;animation:sweep 9s ease-in-out infinite alternate}@keyframes sweep{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}</style>
 <g clip-path="url(#clip)">
-<rect width="1200" height="440" fill="#fbfbfd"/>
-<g filter="url(#blur)" opacity="0.18">
-<circle cx="420" cy="330" r="150" fill="#0071e3"/><circle cx="600" cy="360" r="150" fill="#7b5cff"/><circle cx="780" cy="330" r="150" fill="#e8407f"/>
-</g></g>
-<rect x=".5" y=".5" width="1199" height="439" rx="28" fill="none" stroke="#e8e8ed"/>
+<rect width="1200" height="440" fill="#000000"/>
+<rect width="1200" height="440" fill="url(#dots)"/>
+<g class="sweep" filter="url(#blur)"><polygon points="560,470 640,470 860,-40 340,-40" fill="url(#beam)"/></g>
+<ellipse cx="600" cy="190" rx="360" ry="170" fill="url(#spot)"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="439" rx="28" fill="none" stroke="#262626"/>
 <g text-anchor="middle">
-<text x="600" y="118" class="up" style="animation-delay:.05s" font-size="21" font-weight="600" fill="#6e6e73">Co-founder &amp; CTO · Skipp</text>
-<text x="600" y="208" class="up" style="animation-delay:.15s" font-size="86" font-weight="700" letter-spacing="-3" fill="#1d1d1f">Abhishek Kumar</text>
+<text x="600" y="118" class="up" style="animation-delay:.05s" font-size="21" font-weight="600" fill="#8C8C8C">Co-founder &amp; CTO · Skipp</text>
+<text x="600" y="208" class="up" style="animation-delay:.15s" font-size="86" font-weight="700" letter-spacing="-3" fill="#F5F5F5">Abhishek Kumar</text>
 <text x="600" y="290" class="up" style="animation-delay:.3s" font-size="58" font-weight="700" letter-spacing="-2" fill="url(#g)">Builder. Founder. CTO.</text>
-<text x="600" y="350" class="up" style="animation-delay:.45s" font-size="21" fill="#6e6e73">I build things that are useful, fast, and a little bit crazy.</text>
+<text x="600" y="350" class="up" style="animation-delay:.45s" font-size="21" fill="#8C8C8C">I build things that are useful, fast, and a little bit crazy.</text>
 </g></svg>
