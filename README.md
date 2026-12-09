@@ -1,9 +1,32 @@
-<img src="./assets/banner.svg" width="100%" alt="Abhishek Kumar, Co-founder and CTO at Skipp" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <img src="./assets/hero-light.svg" width="100%" alt="Abhishek Kumar, Co-founder and CTO at Skipp. Fashion, in 30 minutes." />
+</picture>
 
-I lead engineering at **Skipp**, India's first hyperlocal fast-fashion platform, and I'm a Director at **Zwoop Technologies**. My team builds the consumer and rider apps, the real-time inventory layer behind 237+ brands, and the AI that plans demand, ETAs and routes.
+<br />
 
-<sub>TYPESCRIPT &nbsp;·&nbsp; REACT NATIVE &nbsp;·&nbsp; NEXT.JS &nbsp;·&nbsp; NODE.JS &nbsp;·&nbsp; POSTGRESQL &nbsp;·&nbsp; REDIS &nbsp;·&nbsp; AWS</sub>
+<p align="center">
+  I lead engineering at <b>Skipp</b>, India’s first hyperlocal fast-fashion platform,<br />
+  and I’m a Director at <b>Zwoop Technologies</b>, the commerce platform behind Skipp and Alligator.
+</p>
 
-**We're hiring** engineers who care about speed and craft → [abhishek@skipp.co.in](mailto:abhishek@skipp.co.in)
+<br />
 
-[LinkedIn](https://www.linkedin.com/in/abhishekkumar-dev/) &nbsp;·&nbsp; [X](https://x.com/abhishekxcode) &nbsp;·&nbsp; [Email](mailto:abhishek@skipp.co.in)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
+  <img src="./assets/bento-light.svg" width="100%" alt="30-minute delivery in Bengaluru, Delhi and Mumbai. 237+ brands, 95k+ SKUs, same-day in 11 cities." />
+</picture>
+
+<br />
+<br />
+
+<p align="center">
+  <b>We’re hiring</b> engineers who care about speed and craft.<br />
+  <a href="mailto:abhishek@skipp.co.in">abhishek@skipp.co.in</a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abhishekkumar-dev/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://x.com/abhishekxcode">X</a> &nbsp;·&nbsp;
+  <a href="mailto:abhishek@skipp.co.in">Email</a>
+</p>
