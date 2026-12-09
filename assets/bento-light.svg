@@ -1,50 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="784" viewBox="0 -1 1200 784"><defs><linearGradient id="gA" gradientUnits="userSpaceOnUse" x1="32" y1="0" x2="400" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gR" gradientUnits="userSpaceOnUse" x1="406" y1="0" x2="558" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gD" gradientUnits="userSpaceOnUse" x1="30" y1="0" x2="120" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gB" gradientUnits="userSpaceOnUse" x1="952" y1="0" x2="1160" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gS" gradientUnits="userSpaceOnUse" x1="980" y1="0" x2="1164" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gE0" gradientUnits="userSpaceOnUse" x1="336" y1="0" x2="380" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gE1" gradientUnits="userSpaceOnUse" x1="620" y1="0" x2="664" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gE2" gradientUnits="userSpaceOnUse" x1="336" y1="0" x2="380" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gE3" gradientUnits="userSpaceOnUse" x1="620" y1="0" x2="664" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient></defs><style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="784" viewBox="0 -1 1200 784"><defs><linearGradient id="gA" gradientUnits="userSpaceOnUse" x1="32" y1="0" x2="400" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gR" gradientUnits="userSpaceOnUse" x1="406" y1="0" x2="558" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gD" gradientUnits="userSpaceOnUse" x1="30" y1="0" x2="130" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gB" gradientUnits="userSpaceOnUse" x1="952" y1="0" x2="1160" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gS" gradientUnits="userSpaceOnUse" x1="980" y1="0" x2="1164" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gE0" gradientUnits="userSpaceOnUse" x1="336" y1="0" x2="380" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gE1" gradientUnits="userSpaceOnUse" x1="620" y1="0" x2="664" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gE2" gradientUnits="userSpaceOnUse" x1="336" y1="0" x2="380" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient><linearGradient id="gE3" gradientUnits="userSpaceOnUse" x1="620" y1="0" x2="664" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset=".5" stop-color="#7b5cff"/><stop offset="1" stop-color="#e8407f"/></linearGradient></defs><style>
 text{font-family:-apple-system,BlinkMacSystemFont,&quot;SF Pro Display&quot;,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif}
 .up{opacity:0;animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 </style>
 <g class="up" style="animation-delay:0.05s"><rect x="0" y="0" width="592" height="300" rx="28" fill="#f5f5f7" stroke="#e8e8ed"/>
-<text x="36" y="60" font-size="17" font-weight="600" letter-spacing="0" fill="#6e6e73" >30-minute delivery</text>
+<text x="36" y="60" font-size="17" font-weight="600" letter-spacing="0" fill="#6e6e73" >Skipp · fashion, delivered in 30 minutes</text>
 <text x="32" y="190" font-size="112" font-weight="700" letter-spacing="-4" fill="url(#gA)" >30 min</text>
-<text x="36" y="248" font-size="19" font-weight="500" letter-spacing="0" fill="#6e6e73" >Live in Bengaluru, Delhi &amp; Mumbai</text>
+<text x="36" y="248" font-size="19" font-weight="500" letter-spacing="0" fill="#6e6e73" >From the malls &amp; stores already in your city</text>
 <circle cx="482" cy="150" r="76" fill="none" stroke="#e3e3e8" stroke-width="12"/>
 <circle cx="482" cy="150" r="76" fill="none" stroke="url(#gR)" stroke-width="12" stroke-linecap="round" transform="rotate(-90 482 150)" class="arc"/>
 </g>
 <style>.arc{stroke-dasharray:477.5;stroke-dashoffset:477.5;animation:draw 2s cubic-bezier(.65,0,.35,1) .5s forwards}@keyframes draw{to{stroke-dashoffset:238.8}}</style>
 <g class="up" style="animation-delay:0.12s"><rect x="608" y="0" width="288" height="300" rx="28" fill="#f5f5f7" stroke="#e8e8ed"/>
-<text x="640" y="60" font-size="17" font-weight="600" letter-spacing="0" fill="#6e6e73" >Brands on Skipp</text>
-<text x="636" y="176" font-size="80" font-weight="700" letter-spacing="-3" fill="#1d1d1f" >237+</text>
-<text x="640" y="248" font-size="17" font-weight="500" letter-spacing="0" fill="#6e6e73" >Fashion, beauty &amp; luxury</text>
+<text x="640" y="60" font-size="17" font-weight="600" letter-spacing="0" fill="#6e6e73" >Brands onboarded</text>
+<text x="636" y="176" font-size="80" font-weight="700" letter-spacing="-3" fill="#1d1d1f" >250+</text>
+<text x="640" y="248" font-size="17" font-weight="500" letter-spacing="0" fill="#6e6e73" >Fashion &amp; beauty</text>
 </g>
 <g class="up" style="animation-delay:0.19s"><rect x="912" y="0" width="288" height="300" rx="28" fill="#f5f5f7" stroke="#e8e8ed"/>
 <text x="944" y="60" font-size="17" font-weight="600" letter-spacing="0" fill="#6e6e73" >SKUs live</text>
 <text x="940" y="176" font-size="80" font-weight="700" letter-spacing="-3" fill="#1d1d1f" >95k+</text>
-<text x="944" y="248" font-size="17" font-weight="500" letter-spacing="0" fill="#6e6e73" >Synced in real time</text>
+<text x="944" y="248" font-size="17" font-weight="500" letter-spacing="0" fill="#6e6e73" >Synced from real stores</text>
 </g>
 <g class="up" style="animation-delay:0.26s"><rect x="0" y="316" width="288" height="300" rx="28" fill="#f5f5f7" stroke="#e8e8ed"/>
-<text x="32" y="376" font-size="17" font-weight="600" letter-spacing="0" fill="#6e6e73" >Reach</text>
-<text x="28" y="492" font-size="80" font-weight="700" letter-spacing="-3" fill="url(#gD)" >11</text>
-<text x="32" y="536" font-size="19" font-weight="600" letter-spacing="0" fill="#1d1d1f" >cities, same-day</text>
-<text x="32" y="566" font-size="17" font-weight="500" letter-spacing="0" fill="#6e6e73" >Next-day across India</text>
+<text x="32" y="376" font-size="17" font-weight="600" letter-spacing="0" fill="#6e6e73" >Cities live</text>
+<text x="28" y="492" font-size="80" font-weight="700" letter-spacing="-3" fill="url(#gD)" >13</text>
+<text x="32" y="536" font-size="19" font-weight="600" letter-spacing="0" fill="#1d1d1f" >3 in 30 minutes</text>
+<text x="32" y="566" font-size="17" font-weight="500" letter-spacing="0" fill="#6e6e73" >10 with same-day delivery</text>
 </g>
 <g class="up" style="animation-delay:0.33s"><rect x="304" y="316" width="592" height="300" rx="28" fill="#f5f5f7" stroke="#e8e8ed"/>
-<text x="336" y="376" font-size="17" font-weight="600" letter-spacing="0" fill="#6e6e73" >What I build</text>
+<text x="336" y="376" font-size="17" font-weight="600" letter-spacing="0" fill="#6e6e73" >Beyond Skipp: things I build</text>
 <rect x="336" y="419" width="44" height="44" rx="12" fill="url(#gE0)"/>
 <text x="358" y="448" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">1</text>
-<text x="394" y="439" font-size="18" font-weight="600" letter-spacing="0" fill="#1d1d1f" >Consumer &amp; rider apps</text>
-<text x="394" y="462" font-size="15" font-weight="500" letter-spacing="0" fill="#6e6e73" >React Native, offline-first</text>
+<text x="394" y="439" font-size="18" font-weight="600" letter-spacing="0" fill="#1d1d1f" >StackKora</text>
+<text x="394" y="462" font-size="15" font-weight="500" letter-spacing="0" fill="#6e6e73" >Review queues for OSS</text>
 <rect x="620" y="419" width="44" height="44" rx="12" fill="url(#gE1)"/>
 <text x="642" y="448" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">2</text>
-<text x="678" y="439" font-size="18" font-weight="600" letter-spacing="0" fill="#1d1d1f" >Real-time inventory</text>
-<text x="678" y="462" font-size="15" font-weight="500" letter-spacing="0" fill="#6e6e73" >Every brand, synced live</text>
+<text x="678" y="439" font-size="18" font-weight="600" letter-spacing="0" fill="#1d1d1f" >Kitabi</text>
+<text x="678" y="462" font-size="15" font-weight="500" letter-spacing="0" fill="#6e6e73" >Your library, read aloud</text>
 <rect x="336" y="514" width="44" height="44" rx="12" fill="url(#gE2)"/>
 <text x="358" y="543" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">3</text>
-<text x="394" y="534" font-size="18" font-weight="600" letter-spacing="0" fill="#1d1d1f" >Delivery intelligence</text>
-<text x="394" y="557" font-size="15" font-weight="500" letter-spacing="0" fill="#6e6e73" >Forecasting, ETAs, routing</text>
+<text x="394" y="534" font-size="18" font-weight="600" letter-spacing="0" fill="#1d1d1f" >BuiltByChoice</text>
+<text x="394" y="557" font-size="15" font-weight="500" letter-spacing="0" fill="#6e6e73" >Essays on startups &amp; tech</text>
 <rect x="620" y="514" width="44" height="44" rx="12" fill="url(#gE3)"/>
 <text x="642" y="543" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">4</text>
-<text x="678" y="534" font-size="18" font-weight="600" letter-spacing="0" fill="#1d1d1f" >Infrastructure</text>
-<text x="678" y="557" font-size="15" font-weight="500" letter-spacing="0" fill="#6e6e73" >Event-driven, on AWS</text>
+<text x="678" y="534" font-size="18" font-weight="600" letter-spacing="0" fill="#1d1d1f" >Flip</text>
+<text x="678" y="557" font-size="15" font-weight="500" letter-spacing="0" fill="#6e6e73" >AI mock interview coach</text>
 </g>
 <g class="up" style="animation-delay:0.4s"><rect x="912" y="316" width="288" height="300" rx="28" fill="#f5f5f7" stroke="#e8e8ed"/>
 <text x="944" y="376" font-size="17" font-weight="600" letter-spacing="0" fill="#6e6e73" >Off the keyboard</text>
@@ -69,14 +69,14 @@ text{font-family:-apple-system,BlinkMacSystemFont,&quot;SF Pro Display&quot;,&qu
 <text x="386" y="740" text-anchor="middle" font-size="16" font-weight="600" fill="#1d1d1f">Next.js</text>
 <rect x="448" y="714" width="104" height="40" rx="20" fill="#ffffff" stroke="#e8e8ed"/>
 <text x="500" y="740" text-anchor="middle" font-size="16" font-weight="600" fill="#1d1d1f">Node.js</text>
-<rect x="562" y="714" width="132" height="40" rx="20" fill="#ffffff" stroke="#e8e8ed"/>
-<text x="628" y="740" text-anchor="middle" font-size="16" font-weight="600" fill="#1d1d1f">PostgreSQL</text>
-<rect x="704" y="714" width="86" height="40" rx="20" fill="#ffffff" stroke="#e8e8ed"/>
-<text x="747" y="740" text-anchor="middle" font-size="16" font-weight="600" fill="#1d1d1f">Redis</text>
-<rect x="800" y="714" width="68" height="40" rx="20" fill="#ffffff" stroke="#e8e8ed"/>
-<text x="834" y="740" text-anchor="middle" font-size="16" font-weight="600" fill="#1d1d1f">AWS</text>
-<rect x="878" y="714" width="95" height="40" rx="20" fill="#ffffff" stroke="#e8e8ed"/>
-<text x="925.5" y="740" text-anchor="middle" font-size="16" font-weight="600" fill="#1d1d1f">OpenAI</text>
-<rect x="983" y="714" width="123" height="40" rx="20" fill="#ffffff" stroke="#e8e8ed"/>
-<text x="1044.5" y="740" text-anchor="middle" font-size="16" font-weight="600" fill="#1d1d1f">LangChain</text>
+<rect x="562" y="714" width="58" height="40" rx="20" fill="#ffffff" stroke="#e8e8ed"/>
+<text x="591" y="740" text-anchor="middle" font-size="16" font-weight="600" fill="#1d1d1f">Go</text>
+<rect x="630" y="714" width="132" height="40" rx="20" fill="#ffffff" stroke="#e8e8ed"/>
+<text x="696" y="740" text-anchor="middle" font-size="16" font-weight="600" fill="#1d1d1f">PostgreSQL</text>
+<rect x="772" y="714" width="86" height="40" rx="20" fill="#ffffff" stroke="#e8e8ed"/>
+<text x="815" y="740" text-anchor="middle" font-size="16" font-weight="600" fill="#1d1d1f">Redis</text>
+<rect x="868" y="714" width="68" height="40" rx="20" fill="#ffffff" stroke="#e8e8ed"/>
+<text x="902" y="740" text-anchor="middle" font-size="16" font-weight="600" fill="#1d1d1f">AWS</text>
+<rect x="946" y="714" width="95" height="40" rx="20" fill="#ffffff" stroke="#e8e8ed"/>
+<text x="993.5" y="740" text-anchor="middle" font-size="16" font-weight="600" fill="#1d1d1f">OpenAI</text>
 </g></svg>
