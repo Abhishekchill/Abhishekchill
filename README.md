@@ -19,9 +19,14 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg?v=4" />
-  <img src="./assets/bento-light.svg?v=4" width="100%" alt="Skipp: 30-minute fashion delivery, 250+ brands, 95k+ SKUs, 13 cities. Side projects: StackKora, Kitabi, Cleanmacros, Flip. Powerlifting." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg?v=5" />
+  <img src="./assets/bento-light.svg?v=5" width="100%" alt="Skipp: 30-minute fashion delivery, 250+ brands, 95k+ SKUs, 13 cities. Side projects: StackKora, Kitabi, Cleanmacros, Flip. Powerlifting." />
 </picture>
+
+<br />
+<br />
+
+<img src="./assets/tech.svg?v=5" width="100%" alt="Technology and engineering. Built for scale. Engineering: TypeScript, Go, Python, Node.js. Product development: React, Next.js, React Native, API architecture. Systems and infrastructure: PostgreSQL, Redis, Apache Kafka, AWS, Docker, Kubernetes. Artificial intelligence: OpenAI, LLM integration, AI agents, intelligent automation." />
 
 <br />
 <br />
