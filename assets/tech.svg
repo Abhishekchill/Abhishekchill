@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660"><defs><linearGradient id="gH" gradientUnits="userSpaceOnUse" x1="48" y1="0" x2="560" y2="0"><stop offset="0" stop-color="#FFE680"/><stop offset=".5" stop-color="#FFC72C"/><stop offset="1" stop-color="#E09B00"/></linearGradient><linearGradient id="gN" gradientUnits="userSpaceOnUse" x1="48" y1="0" x2="1152" y2="0"><stop offset="0" stop-color="#FFE680"/><stop offset=".5" stop-color="#FFC72C"/><stop offset="1" stop-color="#E09B00"/></linearGradient><linearGradient id="gS" gradientUnits="userSpaceOnUse" x1="960" y1="0" x2="1152" y2="0"><stop offset="0" stop-color="#FFE680"/><stop offset=".5" stop-color="#FFC72C"/><stop offset="1" stop-color="#E09B00"/></linearGradient></defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,&quot;SF Pro Display&quot;,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif}
+.up{opacity:0;animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+</style>
+<rect x=".5" y=".5" width="1199" height="659" rx="28" fill="#111111" stroke="#262626"/>
+<g class="up" style="animation-delay:.05s"><text x="48" y="74" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="3" fill="#FFC72C">TECHNOLOGY &amp; ENGINEERING</text>
+<text x="46" y="140" font-size="52" font-weight="700" letter-spacing="-2" fill="#F5F5F5">Built for scale.</text>
+<text x="48" y="186" font-size="30" font-weight="700" letter-spacing="-1" fill="url(#gH)">The technology behind what’s next.</text>
+<text x="48" y="230" font-size="18" fill="#8C8C8C">A carefully engineered ecosystem powering scalable products, intelligent platforms,</text>
+<text x="48" y="256" font-size="18" fill="#8C8C8C">and high-performance digital infrastructure.</text></g>
+<g class="up" style="animation-delay:0.15s"><rect x="48" y="296" width="264" height="282" rx="20" fill="#161616" stroke="#262626"/>
+<text x="72" y="342" font-size="26" font-weight="700" fill="url(#gN)">01</text>
+<text x="72" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.6" fill="#8C8C8C">ENGINEERING</text>
+<line x1="72" y1="386" x2="288" y2="386" stroke="#262626"/>
+<rect x="72" y="412" width="8" height="2" rx="1" fill="#FFC72C"/><text x="90" y="418" font-size="16" font-weight="500" fill="#F5F5F5">TypeScript</text>
+<rect x="72" y="438" width="8" height="2" rx="1" fill="#FFC72C"/><text x="90" y="444" font-size="16" font-weight="500" fill="#F5F5F5">Go</text>
+<rect x="72" y="464" width="8" height="2" rx="1" fill="#FFC72C"/><text x="90" y="470" font-size="16" font-weight="500" fill="#F5F5F5">Python</text>
+<rect x="72" y="490" width="8" height="2" rx="1" fill="#FFC72C"/><text x="90" y="496" font-size="16" font-weight="500" fill="#F5F5F5">Node.js</text>
+</g>
+<g class="up" style="animation-delay:0.23s"><rect x="328" y="296" width="264" height="282" rx="20" fill="#161616" stroke="#262626"/>
+<text x="352" y="342" font-size="26" font-weight="700" fill="url(#gN)">02</text>
+<text x="352" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.6" fill="#8C8C8C">PRODUCT DEVELOPMENT</text>
+<line x1="352" y1="386" x2="568" y2="386" stroke="#262626"/>
+<rect x="352" y="412" width="8" height="2" rx="1" fill="#FFC72C"/><text x="370" y="418" font-size="16" font-weight="500" fill="#F5F5F5">React</text>
+<rect x="352" y="438" width="8" height="2" rx="1" fill="#FFC72C"/><text x="370" y="444" font-size="16" font-weight="500" fill="#F5F5F5">Next.js</text>
+<rect x="352" y="464" width="8" height="2" rx="1" fill="#FFC72C"/><text x="370" y="470" font-size="16" font-weight="500" fill="#F5F5F5">React Native</text>
+<rect x="352" y="490" width="8" height="2" rx="1" fill="#FFC72C"/><text x="370" y="496" font-size="16" font-weight="500" fill="#F5F5F5">API Architecture</text>
+</g>
+<g class="up" style="animation-delay:0.31s"><rect x="608" y="296" width="264" height="282" rx="20" fill="#161616" stroke="#262626"/>
+<text x="632" y="342" font-size="26" font-weight="700" fill="url(#gN)">03</text>
+<text x="632" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.6" fill="#8C8C8C">SYSTEMS &amp; INFRASTRUCTURE</text>
+<line x1="632" y1="386" x2="848" y2="386" stroke="#262626"/>
+<rect x="632" y="412" width="8" height="2" rx="1" fill="#FFC72C"/><text x="650" y="418" font-size="16" font-weight="500" fill="#F5F5F5">PostgreSQL</text>
+<rect x="632" y="438" width="8" height="2" rx="1" fill="#FFC72C"/><text x="650" y="444" font-size="16" font-weight="500" fill="#F5F5F5">Redis</text>
+<rect x="632" y="464" width="8" height="2" rx="1" fill="#FFC72C"/><text x="650" y="470" font-size="16" font-weight="500" fill="#F5F5F5">Apache Kafka</text>
+<rect x="632" y="490" width="8" height="2" rx="1" fill="#FFC72C"/><text x="650" y="496" font-size="16" font-weight="500" fill="#F5F5F5">AWS</text>
+<rect x="632" y="516" width="8" height="2" rx="1" fill="#FFC72C"/><text x="650" y="522" font-size="16" font-weight="500" fill="#F5F5F5">Docker</text>
+<rect x="632" y="542" width="8" height="2" rx="1" fill="#FFC72C"/><text x="650" y="548" font-size="16" font-weight="500" fill="#F5F5F5">Kubernetes</text>
+</g>
+<g class="up" style="animation-delay:0.39s"><rect x="888" y="296" width="264" height="282" rx="20" fill="#161616" stroke="#262626"/>
+<text x="912" y="342" font-size="26" font-weight="700" fill="url(#gN)">04</text>
+<text x="912" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.6" fill="#8C8C8C">ARTIFICIAL INTELLIGENCE</text>
+<line x1="912" y1="386" x2="1128" y2="386" stroke="#262626"/>
+<rect x="912" y="412" width="8" height="2" rx="1" fill="#FFC72C"/><text x="930" y="418" font-size="16" font-weight="500" fill="#F5F5F5">OpenAI</text>
+<rect x="912" y="438" width="8" height="2" rx="1" fill="#FFC72C"/><text x="930" y="444" font-size="16" font-weight="500" fill="#F5F5F5">LLM Integration</text>
+<rect x="912" y="464" width="8" height="2" rx="1" fill="#FFC72C"/><text x="930" y="470" font-size="16" font-weight="500" fill="#F5F5F5">AI Agents</text>
+<rect x="912" y="490" width="8" height="2" rx="1" fill="#FFC72C"/><text x="930" y="496" font-size="16" font-weight="500" fill="#F5F5F5">Intelligent Automation</text>
+</g>
+<g class="up" style="animation-delay:.5s"><line x1="48" y1="606" x2="1152" y2="606" stroke="#262626"/>
+<text x="48" y="630" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="3" fill="#8C8C8C">ARCHITECTURE. EXECUTION. SCALE.</text>
+<text x="1152" y="632" text-anchor="end" font-size="20" font-weight="700" fill="url(#gS)">Speed is a feature.</text></g>
+</svg>
